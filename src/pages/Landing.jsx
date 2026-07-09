@@ -320,7 +320,7 @@ function Testimonials() {
 const faqs = [
   { q: 'Is CareerPilot free?', a: 'Yes, CareerPilot is completely free for students. Upload your resume and get instant AI analysis at no cost.' },
   { q: 'What resume formats are supported?', a: 'We currently support PDF format (up to 5MB). This ensures accurate text extraction for AI analysis.' },
-  { q: 'How does the AI analyze my resume?', a: 'We use Google\'s Gemini 2.0 Flash AI to extract skills, evaluate them against role requirements, and generate personalized recommendations.' },
+  { q: 'How does the AI analyze my resume?', a: 'We use Groq AI to extract skills, evaluate them against role requirements, and generate personalized recommendations.' },
   { q: 'How accurate is the skill gap analysis?', a: 'Our AI has been calibrated to real job descriptions and achieves 95% accuracy in identifying relevant skills for most tech and business roles.' },
   { q: 'Is my data secure?', a: 'Your resume data is stored securely and is never shared with third parties. You can delete your data at any time from your account settings.' },
 ]

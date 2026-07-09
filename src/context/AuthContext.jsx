@@ -24,10 +24,12 @@ export function AuthProvider({ children }) {
 
   const login = useCallback(async (email, password) => {
     const data = await authService.login({ email, password })
-    localStorage.setItem('cp_token', data.token)
-    localStorage.setItem('cp_user', JSON.stringify({ email, ...data }))
-    setToken(data.token)
-    setUser({ email, ...data })
+    // data now contains: token, message, id, firstName, lastName, email, college, branch, graduationYear, role
+    const { token: jwt, message, ...profile } = data
+    localStorage.setItem('cp_token', jwt)
+    localStorage.setItem('cp_user', JSON.stringify(profile))
+    setToken(jwt)
+    setUser(profile)
     return data
   }, [])
 
