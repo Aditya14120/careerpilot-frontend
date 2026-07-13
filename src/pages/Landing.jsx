@@ -53,11 +53,13 @@ function Hero() {
                 Get Started Free <ArrowRight className="w-4 h-4" />
               </Button>
             </Link>
-            <Link to="/#features">
-              <Button variant="secondary" size="xl">
-                See How It Works
-              </Button>
-            </Link>
+            <Button
+              variant="secondary"
+              size="xl"
+              onClick={() => document.getElementById('features')?.scrollIntoView({ behavior: 'smooth' })}
+            >
+              See How It Works
+            </Button>
           </motion.div>
 
           <motion.p variants={fadeUp} className="text-xs text-text-tertiary">

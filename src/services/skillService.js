@@ -10,4 +10,9 @@ export const skillService = {
     const { data } = await api.get(`/skill/resume/${resumeId}`)
     return data
   },
+
+  analyze: async (resumeId) => {
+    const { data } = await api.post(`/skill/analyze/${resumeId}`)
+    return data
+  },
 }
